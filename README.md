@@ -38,4 +38,4 @@ The Bakery Management System is a web-based application developed to manage bake
 6. Open the project through localhost in your browser.
 
 ## Author
-BCA Graduate | 2026
+AMIRODDIN JAGIRDAR BCA Graduate  2026
